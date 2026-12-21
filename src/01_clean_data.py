@@ -69,7 +69,7 @@ for c in ["PassengerId", "SibSp", "Parch", "Family_Size"]:
 df["Survived"] = df["Survived"].astype(int)  # keep 0/1 numeric for modelling
 df["Pclass"] = df["Pclass"].astype(int)
 
-# ----------- 7. VALIDATE -----------
+# ------------ 7. VALIDATE ------------
 assert df.PassengerId.is_unique
 assert df[["Age", "Fare", "Embarked"]].notna().all().all()
 assert df.Age.between(0, 100).all() and (df.Fare > 0).all()
