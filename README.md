@@ -174,5 +174,3 @@ python src/03_build_dashboard.py
 Then open `dashboard/index.html` in a browser (internet needed to load the chart library).
 
 **Optional, GitHub Pages:** go to **Settings → Pages**, choose **Deploy from a branch**, `main` and `/ (root)`, then save. The dashboard is then available at the GitHub Pages link at the top of this file.
-#   S W Y N E X - F i n a l - D a t a - A n a l y t i c s - P r o j e c t  
- 
